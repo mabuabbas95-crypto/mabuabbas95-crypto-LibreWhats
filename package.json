@@ -1,0 +1,21 @@
+{
+  "name": "librewhats-native",
+  "version": "2.4.0",
+  "private": true,
+  "description": "LibreWhats Kanban - Android (Capacitor) and Windows (Tauri) shells around the same web app",
+  "scripts": {
+    "prepare:android": "node scripts/prepare-www.mjs android",
+    "prepare:windows": "node scripts/prepare-www.mjs windows"
+  },
+  "dependencies": {
+    "@capacitor/android": "latest",
+    "@capacitor/app": "latest",
+    "@capacitor/background-runner": "latest",
+    "@capacitor/browser": "latest",
+    "@capacitor/core": "latest"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "latest",
+    "@tauri-apps/cli": "latest"
+  }
+}
